@@ -1,0 +1,445 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" type="image/png" href="assets/favicon.png">
+<link rel="apple-touch-icon" href="assets/favicon.png">
+<title>Berk Dental — General &amp; Cosmetic Dentist in Annandale, VA</title>
+<meta name="description" content="Berk Dental in Annandale, VA — Dr. Steven H. Berk, D.D.S. offers general &amp; cosmetic dentistry, same-day CEREC crowns, implants, and veneers. 5-star care. Book today.">
+<link rel="canonical" href="https://berkdental.com/">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://berkdental.com/">
+<meta property="og:title" content="Berk Dental — General &amp; Cosmetic Dentist in Annandale, VA">
+<meta property="og:description" content="Dr. Steven H. Berk, D.D.S. — general &amp; cosmetic dentistry in Annandale, VA. Same-day CEREC crowns, implants, veneers and a smile you're proud to show off.">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/tabler-icons/3.35.0/tabler-icons.min.css">
+<link rel="stylesheet" href="assets/site.css">
+<link rel="stylesheet" href="assets/anim.css">
+
+<!-- Critical above-the-fold CSS -->
+<style>
+  body{margin:0;background:#0B1E34;}
+  .hero{position:relative;min-height:100vh;background:#0B1E34 url(assets/img/newhero.png) center right / cover no-repeat;display:flex;align-items:center;overflow:hidden;}
+  .hero__overlay{position:absolute;inset:0;z-index:1;background:linear-gradient(to right, rgba(11,31,58,.92) 0%, rgba(11,31,58,.75) 35%, rgba(11,31,58,.2) 60%, transparent 100%);}
+  .hero::after{content:"";position:absolute;inset:0;z-index:1;pointer-events:none;background:radial-gradient(circle at 72% 50%, rgba(201,169,110,.15), transparent 46%);}
+  .hero__particles{position:absolute;inset:0;z-index:1;pointer-events:none;}
+  .hero__content{position:relative;z-index:2;width:100%;padding:calc(var(--nav-h) + 24px) 6vw 48px;}
+  .hero__copy{max-width:min(560px,46vw);}
+  .hero h1{font-size:clamp(40px,5vw,68px);color:#fff;line-height:1.08;margin:0;}
+  .hero h1 em{font-style:italic;color:var(--gold);}
+  .hw{display:inline-block;opacity:0;transform:translateY(12px);transition:opacity .5s ease,transform .5s ease;}
+  .hero.hero-go .hw{opacity:1;transform:none;}
+  .hero__sub{color:rgba(238,242,248,.85);font-size:18px;max-width:520px;margin:24px 0 36px;line-height:1.65;opacity:0;transform:translateY(12px);transition:opacity .5s ease,transform .5s ease;transition-delay:1.05s;}
+  .hero__cta{display:flex;gap:16px;flex-wrap:wrap;opacity:0;transform:translateY(12px);transition:opacity .5s ease,transform .5s ease;transition-delay:1.25s;}
+  .hero__cta .btn{transition:background .2s ease,border-color .2s ease,color .2s ease,box-shadow .2s ease-out,transform .2s ease-out;}
+  .hero__cta .btn-gold:hover{box-shadow:0 8px 25px rgba(201,169,110,.4);transform:translateY(-1px);}
+  .hero__cta .btn-ghost:hover{box-shadow:0 8px 25px rgba(255,255,255,.1);transform:translateY(-1px);}
+  .trust-bar{display:grid;grid-template-columns:1fr 1fr;gap:20px 30px;margin-top:44px;max-width:480px;}
+  .trust-bar .stat{display:flex;align-items:center;gap:13px;opacity:0;transform:translateY(12px);transition:opacity .5s ease,transform .5s ease;}
+  .trust-bar .tb-ico{font-size:26px;color:var(--gold);flex-shrink:0;}
+  .hero.hero-go .hero__sub,.hero.hero-go .hero__cta,.hero.hero-go .trust-bar .stat{opacity:1;transform:none;}
+  .trust-bar .stat .n{font-family:'Cormorant Garamond',serif;font-size:28px;color:#fff;line-height:1;}
+  .trust-bar .stat .n--sm{font-size:21px;}
+  .hero-star{text-shadow:0 0 10px rgba(201,169,110,.9),0 0 20px rgba(201,169,110,.5);}
+  .trust-bar .stat .l{font-size:11px;color:rgba(238,242,248,.62);letter-spacing:.1em;text-transform:uppercase;margin-top:4px;}
+  .trust-bar .vr{display:none;}
+  @media (max-width:768px){
+    .hero{min-height:92vh;background-position:center bottom;align-items:flex-start;}
+    .hero__overlay{background:linear-gradient(to bottom, rgba(11,31,58,.94) 26%, rgba(11,31,58,.55) 60%, rgba(11,31,58,.12) 100%);}
+    .hero::after{background:radial-gradient(circle at 50% 80%, rgba(201,169,110,.16), transparent 52%);}
+    .hero__content{padding:calc(var(--nav-h) + 44px) 24px 56px 24px;}
+    .hero__copy{max-width:none;}
+    .hero__cta .btn{width:100%;}
+    .trust-bar{gap:20px;margin-top:38px;}
+    .trust-bar .vr{display:none;}
+  }
+  @media (prefers-reduced-motion: reduce){
+    .hw,.hero__sub,.hero__cta,.trust-bar .stat{opacity:1 !important;transform:none !important;}
+  }
+</style>
+
+<!-- Schema.org Dentist -->
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"Dentist",
+  "name":"Berk Dental — Steven H. Berk, D.D.S.",
+  "image":"https://berkdental.com/assets/logo.png",
+  "url":"https://berkdental.com/",
+  "telephone":"+1-703-750-9300",
+  "priceRange":"$$",
+  "address":{"@type":"PostalAddress","streetAddress":"7010 Evergreen Court","addressLocality":"Annandale","addressRegion":"VA","postalCode":"22003","addressCountry":"US"},
+  "openingHoursSpecification":[
+    {"@type":"OpeningHoursSpecification","dayOfWeek":"Monday","opens":"11:00","closes":"18:30"},
+    {"@type":"OpeningHoursSpecification","dayOfWeek":["Tuesday","Wednesday","Thursday"],"opens":"08:00","closes":"16:30"},
+    {"@type":"OpeningHoursSpecification","dayOfWeek":"Friday","opens":"08:00","closes":"14:00"}
+  ],
+  "aggregateRating":{"@type":"AggregateRating","ratingValue":"4.9","reviewCount":"1500"},
+  "medicalSpecialty":["Cosmetic Dentistry","Restorative Dentistry","General Dentistry"]
+}
+</script>
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+
+<!-- ===== NAV ===== -->
+<nav class="nav" aria-label="Primary">
+  <div class="container nav__inner">
+    <a class="nav__logo" href="index.html" aria-label="Berk Dental — home">
+      <img src="assets/logo.png" alt="Berk Dental — Steven H. Berk, D.D.S.">
+    </a>
+    <ul class="nav__links">
+      <li><a href="index.html" aria-current="page">Home</a></li>
+      <li><a href="patient-info.html">Patient Info</a></li>
+      <li><a href="about.html">Dr. Berk</a></li>
+      <li><a href="services.html">Services</a></li>
+      <li><a href="dental-health.html">Dental Health</a></li>
+      <li><a href="appointments.html">Appointments</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+    <div class="nav__cta"><a class="btn btn-line" href="#" aria-label="Pay your bill online">Pay Now</a><a class="btn btn-gold" href="appointments.html">Book Appointment</a></div>
+    <button class="nav__toggle" aria-label="Open menu" aria-expanded="false" aria-controls="drawer"><i class="ti ti-menu-2"></i></button>
+  </div>
+</nav>
+<div class="drawer" id="drawer">
+  <ul>
+    <li><a href="index.html" aria-current="page">Home</a></li>
+    <li><a href="patient-info.html">Patient Info</a></li>
+    <li><a href="about.html">Dr. Berk</a></li>
+    <li><a href="services.html">Services</a></li>
+    <li><a href="dental-health.html">Dental Health</a></li>
+    <li><a href="appointments.html">Appointments</a></li>
+    <li><a href="contact.html">Contact</a></li>
+    <li><a href="reviews.html">Reviews</a></li>
+  </ul>
+  <a class="btn btn-gold btn-block" href="appointments.html">Book Appointment</a>
+  <a class="btn btn-line btn-block" href="#" style="margin-top:12px" aria-label="Pay your bill online">Pay Now</a>
+</div>
+
+<main id="main">
+
+  <!-- ===== HERO ===== -->
+  <header class="hero">
+    <div class="hero__overlay"></div>
+    <canvas class="hero__particles" id="heroParticles" aria-hidden="true"></canvas>
+    <div class="hero__content">
+      <div class="hero__copy">
+        <span class="eyebrow">General &amp; Cosmetic Dentistry · Annandale, VA</span>
+        <h1 id="heroHeadline"><span class="hw">Let</span> <span class="hw">Us</span> <span class="hw">Give</span> <span class="hw">You</span><br><span class="hw">Something</span> <span class="hw">to</span> <span class="hw"><em>Smile</em></span> <span class="hw">About</span></h1>
+        <p class="hero__sub">Trusted by Northern Virginia families for over 20 years, delivering exceptional dental care with a warm, patient-first approach.</p>
+        <div class="hero__cta">
+          <a class="btn btn-gold btn-lg" href="appointments.html"><i class="ti ti-calendar-heart"></i> Book an Appointment</a>
+          <a class="btn btn-ghost btn-lg" href="about.html">Meet Dr. Berk</a>
+        </div>
+        <div class="trust-bar">
+          <div class="stat" style="transition-delay:1.40s"><i class="ti ti-star-filled tb-ico"></i><div class="tb-txt"><div class="n"><span id="cuRating">4.5</span></div><div class="l">Star Rating</div></div></div>
+          <div class="stat" style="transition-delay:1.55s"><i class="ti ti-messages tb-ico"></i><div class="tb-txt"><div class="n"><span id="cuReviews">0</span>+</div><div class="l">Patient Reviews</div></div></div>
+          <div class="stat" style="transition-delay:1.70s"><i class="ti ti-award tb-ico"></i><div class="tb-txt"><div class="n"><span id="cuYears">0</span>+</div><div class="l">Years Experience</div></div></div>
+          <div class="stat" style="transition-delay:1.85s"><i class="ti ti-map-pin tb-ico"></i><div class="tb-txt"><div class="n n--sm">Northern VA</div><div class="l">Proudly Serving</div></div></div>
+        </div>
+        <p class="trust-src">Ratings across Google, Birdeye &amp; Healthgrades</p>
+      </div>
+    </div>
+  </header>
+
+  <!-- ===== WHY PATIENTS TRUST DR. BERK ===== -->
+  <section class="section bg-off">
+    <div class="container">
+      <div class="section-head center reveal">
+        <span class="eyebrow">A Reputation Earned</span>
+        <h2 class="h-lg">Why Patients Trust Dr. Berk</h2>
+      </div>
+      <div class="trust-cards">
+        <article class="card card--topgold card-lift reveal from-scale">
+          <div class="icon-badge"><i class="ti ti-award"></i></div>
+          <h3 class="card-title">20+ Years of Experience</h3>
+          <p class="card-desc">Two decades of dedicated, hands-on care have made Dr. Berk a familiar and trusted name for Northern Virginia families.</p>
+        </article>
+        <article class="card card--topgold card-lift reveal from-scale" style="transition-delay:.12s">
+          <div class="icon-badge"><i class="ti ti-star-filled"></i></div>
+          <h3 class="card-title">1,500+ Patient Reviews</h3>
+          <p class="card-desc">A 5.0 rating on Google and 4.9 on Birdeye — backed by more than 1,500 reviews across Google, Birdeye, and Healthgrades.</p>
+        </article>
+        <article class="card card--topgold card-lift reveal from-scale" style="transition-delay:.24s">
+          <div class="icon-badge"><i class="ti ti-dental"></i></div>
+          <h3 class="card-title">Comprehensive Dental Care</h3>
+          <p class="card-desc">Preventive, restorative, and cosmetic dentistry — all delivered under one trusted roof, close to home.</p>
+        </article>
+        <article class="card card--topgold card-lift reveal from-scale" style="transition-delay:.36s">
+          <div class="icon-badge"><i class="ti ti-heart-handshake"></i></div>
+          <h3 class="card-title">Patient-First Approach</h3>
+          <p class="card-desc">Comfort, clear communication, and lasting relationships are at the heart of every visit to our practice.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== SERVICES PREVIEW ===== -->
+  <section class="section bg-white">
+    <div class="container">
+      <div class="section-head center reveal">
+        <span class="eyebrow">What We Offer</span>
+        <h2 class="h-lg">Complete Care, Beautiful Results</h2>
+        <p class="lead">A full scope of general and cosmetic dentistry under one roof — so you can keep your care simple, comfortable, and close to home.</p>
+      </div>
+      <div class="grid-3">
+        <article class="card-svc card-lift reveal from-scale">
+          <div class="card-svc__media"><img src="https://images.unsplash.com/photo-1606811971618-4486d14f3f99?w=800&q=80" alt="Close-up cosmetic dental care" loading="lazy"></div>
+          <div class="card-svc__body">
+            <h3 class="card-title">Cosmetic Dentistry</h3>
+            <p class="card-desc">Porcelain veneers, professional whitening, bonding and clear braces to redesign the smile you've always wanted.</p>
+            <a class="text-link" href="services.html">Learn More <i class="ti ti-arrow-right"></i></a>
+          </div>
+        </article>
+        <article class="card-svc card-lift reveal from-scale" style="transition-delay:.15s">
+          <div class="card-svc__media"><img src="https://images.unsplash.com/photo-1588776814546-1ffcf47267a5?w=800&q=80" alt="Reviewing dental imaging" loading="lazy"></div>
+          <div class="card-svc__body">
+            <h3 class="card-title">Restorative Dentistry</h3>
+            <p class="card-desc">Dental implants, crowns, bridges and same-day CEREC restorations to rebuild function, comfort and confidence.</p>
+            <a class="text-link" href="services.html">Learn More <i class="ti ti-arrow-right"></i></a>
+          </div>
+        </article>
+        <article class="card-svc card-lift reveal from-scale" style="transition-delay:.3s">
+          <div class="card-svc__media"><img src="assets/img/card-general.png" alt="A father and daughter smiling together" loading="lazy"></div>
+          <div class="card-svc__body">
+            <h3 class="card-title">General &amp; Preventive</h3>
+            <p class="card-desc">Exams, cleanings, gum care and child dentistry that keep your whole family healthy for years to come.</p>
+            <a class="text-link" href="services.html">Learn More <i class="ti ti-arrow-right"></i></a>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== WHY CHOOSE US ===== -->
+  <section class="section bg-off">
+    <div class="container">
+      <div class="why-wrap">
+        <div class="section-head reveal" style="margin-bottom:0">
+          <span class="eyebrow">Why Berk Dental</span>
+          <h2 class="h-lg">Dentistry that feels<br>genuinely personal</h2>
+          <p class="lead">As a solo, owner-operated practice, you're cared for by Dr. Berk himself — every visit, every time.</p>
+        </div>
+        <div class="pillars">
+          <div class="pillar reveal">
+            <i class="ti ti-certificate"></i>
+            <h3>Trusted Credentials</h3>
+            <p>DDS from New York University with a hospital residency — and an ADA &amp; AGD member.</p>
+          </div>
+          <div class="pillar reveal d1">
+            <i class="ti ti-device-desktop-cog"></i>
+            <h3>Modern Technology</h3>
+            <p>CEREC same-day crowns and laser therapy — advanced care without the second visit.</p>
+          </div>
+          <div class="pillar reveal d1">
+            <i class="ti ti-award"></i>
+            <h3>Award-Winning Care</h3>
+            <p>Recipient of the Ellen S. Flannigan Award for outstanding community commitment.</p>
+          </div>
+          <div class="pillar reveal d2">
+            <i class="ti ti-mood-heart"></i>
+            <h3>A Comfortable Visit</h3>
+            <p>An immaculate, modern office and a friendly team who guide you every step of the way.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== SOCIAL PROOF ===== -->
+  <section class="section bg-navy quote-sec quote-sec--bg bg-pan">
+    <div class="container reveal">
+      <i class="ti ti-quote quote-mark" aria-hidden="true"></i>
+      <blockquote>
+        Immaculate, modern, and very comfortable office. The staff — Shari, Natasha, Helena and Dr. Berk — are extremely friendly, knowledgeable and professional. They embody customer care and work with you every step of the way.
+      </blockquote>
+      <div class="quote-meta">
+        <div class="stars" data-starfill="5" aria-label="5 out of 5 stars"></div>
+        <div class="quote-attr">Verified Patient Review · 1,500+ reviews across Google, Birdeye &amp; Healthgrades</div>
+      </div>
+      <a class="text-link" href="reviews.html" style="margin-top:8px">Read All Reviews <i class="ti ti-arrow-right"></i></a>
+    </div>
+  </section>
+
+  <!-- ===== MEET DR BERK ===== -->
+  <section class="section bg-white">
+    <div class="container meet">
+      <div class="meet__media reveal">
+        <img src="assets/img/dr-berk.png" alt="Dr. Steven H. Berk, D.D.S." loading="lazy">
+      </div>
+      <div class="meet__text reveal d1">
+        <span class="eyebrow">Meet Your Dentist</span>
+        <h2 class="h-lg">Dr. Steven H. Berk, D.D.S.</h2>
+        <p class="lead">A graduate of New York University with a hospital general-practice residency, Dr. Berk has cared for Northern Virginia families since 2005 and has owned the Annandale practice since 2012.</p>
+        <p style="margin-top:18px;color:var(--ink-soft)">Beyond the office, he volunteers with the Northern Virginia Dental Clinic for underserved patients and sits on its Executive Board — work recognized with the Ellen S. Flannigan Award.</p>
+        <a class="btn btn-outline" href="about.html" style="margin-top:32px">Learn More About Dr. Berk</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== FINAL CTA ===== -->
+  <section class="section--tight bg-navy final-cta">
+    <div class="container reveal">
+      <span class="eyebrow">New Patients Welcome</span>
+      <h2 class="h-xl">Ready for a Smile You Love?</h2>
+      <p class="lead" style="max-width:600px;margin-left:auto;margin-right:auto">Evening hours on Mondays, most insurance accepted, and a team that makes every visit easy. Your healthiest, brightest smile starts here.</p>
+      <a class="btn btn-gold btn-lg" href="appointments.html" style="margin-top:14px"><i class="ti ti-calendar-heart"></i> Book Your Appointment</a>
+    </div>
+  </section>
+
+</main>
+
+<!-- ===== FOOTER ===== -->
+<footer class="footer">
+  <div class="container">
+    <div class="footer__grid">
+      <div class="footer__col footer__brand">
+        <div class="footer__logo"><img src="assets/logo.png" alt="Berk Dental"></div>
+        <p class="footer__tag">A bright, healthy smile can be yours. General &amp; cosmetic dentistry delivered with a personal touch in Annandale, Virginia.</p>
+        <div class="footer__social">
+          <a href="https://x.com/StevenBerk1" target="_blank" rel="noopener" aria-label="Dr. Steven Berk on X"><i class="ti ti-brand-x"></i></a>
+          <a href="https://www.facebook.com/StevenBerkDdsPlc" target="_blank" rel="noopener" aria-label="Berk Dental on Facebook"><i class="ti ti-brand-facebook"></i></a>
+          <a href="https://www.linkedin.com/in/steven-berk-dentist-23365717/" target="_blank" rel="noopener" aria-label="Dr. Steven Berk on LinkedIn"><i class="ti ti-brand-linkedin"></i></a>
+        </div>
+      </div>
+      <div class="footer__col">
+        <h4>Quick Links</h4>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About Dr. Berk</a></li>
+          <li><a href="services.html">Services</a></li>
+          <li><a href="appointments.html">Appointments</a></li>
+          <li><a href="dental-health.html">Dental Health</a></li>
+          <li><a href="reviews.html">Patient Reviews</a></li>
+          <li><a href="contact.html">Contact &amp; Bill Pay</a></li>
+        </ul>
+      </div>
+      <div class="footer__col footer__col--contact">
+        <h4>Visit Us</h4>
+        <div class="footer__contact">
+          <div class="row"><i class="ti ti-map-pin"></i><span>7010 Evergreen Court<br>Annandale, VA 22003</span></div>
+          <div class="row"><i class="ti ti-phone"></i><a href="tel:+17037509300">703-750-9300</a></div>
+          <dl class="footer__hours">
+            <dt>Monday</dt><dd>11:00a – 6:30p</dd>
+            <dt>Tue – Thu</dt><dd>8:00a – 4:30p</dd>
+            <dt>Friday</dt><dd>8:00a – 2:00p</dd><dt>Sat – Sun</dt><dd>Closed</dd>
+          </dl>
+        </div>
+      </div>
+    </div>
+    <div class="footer__bar">
+      <span>© 2025 Berk Dental. Designed by <a href="https://kwadigital.com" target="_blank" rel="noopener">KWA Digital</a>.</span>
+      <span>7010 Evergreen Court, Annandale, VA · 703-750-9300</span>
+    </div>
+  </div>
+</footer>
+
+<style>
+  /* Home page-specific */
+  .grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:28px;}
+  .trust-cards{display:grid;grid-template-columns:repeat(4,1fr);gap:24px;}
+  .trust-cards .card-title{font-size:22px;margin-bottom:10px;}
+  .trust-cards .card-desc{color:var(--ink-soft);font-size:15px;line-height:1.6;}
+  @media(max-width:860px){.trust-cards{grid-template-columns:1fr 1fr;}}
+  @media(max-width:520px){.trust-cards{grid-template-columns:1fr;}}
+  .card-svc{display:flex;flex-direction:column;background:#fff;border:1px solid var(--line);border-top:3px solid var(--gold);overflow:hidden;transition:transform .2s var(--ease),border-color .2s var(--ease);}
+  .card-svc.card-lift:hover{transform:translateY(-6px);border-color:var(--gold);border-top-color:#ddc08a;}
+  .card-svc__media{aspect-ratio:16/10;overflow:hidden;background:var(--offwhite);}
+  .card-svc__media img{width:100%;height:100%;object-fit:cover;transition:transform .45s var(--ease);}
+  .card-svc:hover .card-svc__media img{transform:scale(1.05);}
+  .card-svc__body{padding:28px 30px 32px;display:flex;flex-direction:column;flex:1;}
+  .card-svc .card-desc{margin-bottom:20px;}
+  .quote-sec--bg{position:relative;overflow:hidden;}
+  .quote-sec--bg::before{content:"";position:absolute;inset:0;background:url(assets/img/socialproof-bg.png) center/cover no-repeat;background-size:130% auto;opacity:.26;}
+  .quote-sec--bg>.container{position:relative;z-index:1;}
+  .card-title{font-size:27px;margin-bottom:12px;}
+  .card-desc{color:var(--ink-soft);font-size:15.5px;margin-bottom:24px;line-height:1.6;}
+  .why-wrap{display:grid;grid-template-columns:1fr 1.1fr;gap:64px;align-items:center;}
+  .pillars{display:grid;grid-template-columns:1fr 1fr;gap:38px 40px;}
+  .pillar i{font-size:30px;color:var(--gold);display:block;margin-bottom:14px;}
+  .pillar h3{font-size:23px;margin-bottom:8px;}
+  .pillar p{color:var(--ink-soft);font-size:15px;line-height:1.6;}
+  .quote-sec{text-align:center;}
+  .quote-mark{font-size:52px;color:var(--gold);opacity:.9;}
+  .quote-sec blockquote{font-family:'Cormorant Garamond',serif;font-size:clamp(26px,3.6vw,40px);line-height:1.32;color:#fff;max-width:920px;margin:18px auto 30px;font-weight:500;}
+  .quote-meta{display:flex;flex-direction:column;align-items:center;gap:8px;margin-bottom:22px;}
+  .quote-attr{font-size:14px;letter-spacing:.04em;color:var(--on-navy-soft);}
+  .meet{display:grid;grid-template-columns:.85fr 1.15fr;gap:64px;align-items:center;}
+  .meet__media{position:relative;}
+  .meet__media img{width:100%;border:1px solid var(--line);background:var(--offwhite);}
+  .meet__media::before{content:"";position:absolute;top:-18px;left:-18px;width:120px;height:120px;border-top:3px solid var(--gold);border-left:3px solid var(--gold);}
+  .final-cta{text-align:center;}
+  .final-cta h2{color:#fff;margin:6px 0 8px;}
+  @media (max-width:880px){
+    .why-wrap{grid-template-columns:1fr;gap:44px;}
+    .meet{grid-template-columns:1fr;gap:40px;}
+    .meet__media{max-width:380px;}
+  }
+  @media (max-width:768px){
+    .grid-3{grid-template-columns:1fr;gap:20px;}
+  }
+  @media (max-width:560px){
+    .pillars{grid-template-columns:1fr;gap:30px;}
+  }
+</style>
+
+<script src="assets/site.js"></script>
+<script src="assets/anim.js"></script>
+<script>
+/* Homepage hero controller — word stagger, reveal sequence, count-up, particles */
+(function(){
+  var reduce = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var hero = document.querySelector('.hero');
+
+  /* headline word stagger: 150ms start, 60ms between words */
+  document.querySelectorAll('#heroHeadline .hw').forEach(function(w,i){
+    w.style.transitionDelay = (0.15 + i*0.06) + 's';
+  });
+  if(reduce){ if(hero) hero.classList.add('hero-go'); }
+  else { requestAnimationFrame(function(){ requestAnimationFrame(function(){ if(hero) hero.classList.add('hero-go'); }); }); }
+
+  /* count-up */
+  function countUp(el, from, to, dur, dec){
+    if(!el) return;
+    if(reduce){ el.textContent = to.toFixed(dec); return; }
+    var t0=null;
+    function step(ts){ if(t0===null)t0=ts; var p=Math.min((ts-t0)/dur,1); var e=1-Math.pow(1-p,3);
+      el.textContent=(from+(to-from)*e).toFixed(dec); if(p<1) requestAnimationFrame(step); else el.textContent=to.toFixed(dec); }
+    requestAnimationFrame(step);
+  }
+  setTimeout(function(){
+    countUp(document.getElementById('cuRating'),4.5,4.9,1000,1);
+    countUp(document.getElementById('cuReviews'),0,1500,1500,0);
+    countUp(document.getElementById('cuYears'),0,20,1200,0);
+  }, reduce ? 0 : 1450);
+
+  /* floating-crystal particles */
+  if(reduce) return;
+  var c = document.getElementById('heroParticles'); if(!c || !hero) return;
+  var ctx = c.getContext('2d'), W=0, H=0, parts=[];
+  function size(){ W = c.width = hero.offsetWidth; H = c.height = hero.offsetHeight; }
+  function mk(seed){ return {x:Math.random()*W, y: seed ? Math.random()*H : H + Math.random()*40,
+    r:1+Math.random()*2, s:0.3+Math.random()*0.5, drift:(Math.random()-0.5)*0.4, gold:Math.random()<0.5}; }
+  function init(){ size(); parts=[]; for(var i=0;i<25;i++) parts.push(mk(true)); }
+  function frame(){
+    ctx.clearRect(0,0,W,H);
+    for(var i=0;i<parts.length;i++){
+      var p=parts[i]; p.y -= p.s; p.x += p.drift;
+      if(p.y < -10){ parts[i]=mk(false); continue; }
+      var fade = p.y < H*0.18 ? Math.max(0, p.y/(H*0.18)) : 1;
+      ctx.beginPath(); ctx.arc(p.x, p.y, p.r, 0, 6.2832);
+      ctx.fillStyle = p.gold ? 'rgba(201,169,110,'+(0.5*fade)+')' : 'rgba(255,255,255,'+(0.4*fade)+')';
+      ctx.fill();
+    }
+    requestAnimationFrame(frame);
+  }
+  init(); frame();
+  var t; window.addEventListener('resize', function(){ clearTimeout(t); t=setTimeout(init,200); });
+})();
+</script>
+</body>
+</html>
